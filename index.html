@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">خانقاہ رائے پور | تحقیقی مجلہ، تراجم اور اسانید</title>
+  <meta name="description" content="خانقاہ رائے پور، حضرت مولانا شاہ عبد القادر رائے پوری اور حضرت شاہ عبد الجلیل رائے پوری کی حیات، خدمات، اسانید اور تاریخی دستاویزات کا تحقیقی مرکز۔" />
+  <meta name="keywords" content="خانقاہ رائے پور, عبد القادر رائے پوری, عبد الجلیل رائے پوری, خانقاه رايبور, Khanqah Raipur, Raipuri, اسانید, تراجم" />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "خانقاہ رائے پور - Khanqah Raipur",
+    "inLanguage": ["ur", "ar", "en"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-ivory: #FAF8F3;
+      --bg-card: #FFFFFF;
+      --primary-deep: #231F36;
+      --primary-emerald: #1B4332;
+      --accent-gold: #B08D57;
+      --text-main: #222222;
+      --text-muted: #5F5B54;
+      --border-soft: #E8E2D5;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Nastaliq Urdu', 'Tajawal', sans-serif;
+      background-color: var(--bg-ivory);
+      color: var(--text-main);
+      line-height: 2;
+    }
+    html[lang="ar"] body, html[lang="en"] body {
+      font-family: 'Tajawal', sans-serif;
+      line-height: 1.8;
+    }
+
+    header {
+      background: var(--primary-deep);
+      color: #FAF8F3;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Amiri', serif;
+      font-size: 20px;
+      color: var(--accent-gold);
+    }
+    .brand-text h1 {
+      font-family: 'Amiri', serif;
+      font-size: 22px;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    .brand-text span {
+      font-family: 'Tajawal', sans-serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      color: #D2CBB8;
+      text-transform: uppercase;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    nav a {
+      color: #EAE4D7;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent-gold); }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      background: rgba(255,255,255,0.08);
+      padding: 4px;
+      border-radius: 8px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: #EAE4D7;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: 'Tajawal', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .lang-btn.active {
+      background: var(--accent-gold);
+      color: #fff;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #231F36 0%, #2E294E 60%, #1B4332 100%);
+      color: #FAF8F3;
+      padding: 72px 20px 64px;
+      text-align: center;
+      border-bottom: 4px solid var(--accent-gold);
+    }
+    .hero-inner { max-width: 820px; margin: auto; }
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid rgba(176, 141, 87, 0.6);
+      color: #E6CFA3;
+      padding: 4px 16px;
+      border-radius: 99px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+    .hero h2 {
+      font-family: 'Amiri', serif;
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 16px;
+      color: #E2DDD0;
+      margin-bottom: 28px;
+    }
+    .search-box {
+      max-width: 560px;
+      margin: auto;
+      display: flex;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+    .search-box input {
+      flex: 1;
+      border: none;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 15px;
+      outline: none;
+    }
+    .search-box button {
+      background: var(--accent-gold);
+      color: #fff;
+      border: none;
+      padding: 0 22px;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    section {
+      max-width: 1200px;
+      margin: 52px auto;
+      padding: 0 20px;
+    }
+    .section-header {
+      border-bottom: 2px solid var(--border-soft);
+      padding-bottom: 12px;
+      margin-bottom: 24px;
+    }
+    .section-header h3 {
+      font-family: 'Amiri', serif;
+      font-size: 28px;
+      color: var(--primary-deep);
+    }
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 22px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 26px rgba(35,31,54,0.08);
+    }
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: #F3EFE6;
+      color: var(--primary-emerald);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-family: 'Tajawal', sans-serif;
+    }
+    .card h4 {
+      font-family: 'Amiri', serif;
+      font-size: 21px;
+      color: var(--primary-deep);
+      line-height: 1.5;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .card-meta {
+      font-size: 12px;
+      color: #8A8478;
+      border-top: 1px solid #F0ECE1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-family: 'Tajawal', sans-serif;
+    }
+    .btn-read {
+      background: none;
+      border: none;
+      color: var(--primary-emerald);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .daily-quote {
+      background: var(--primary-deep);
+      color: #FAF8F3;
+      border-radius: 16px;
+      padding: 36px 28px;
+      text-align: center;
+      border: 1px solid var(--accent-gold);
+    }
+    .daily-quote span {
+      color: var(--accent-gold);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .daily-quote blockquote {
+      font-family: 'Amiri', serif;
+      font-size: clamp(20px, 3vw, 28px);
+      margin: 14px auto;
+      max-width: 780px;
+      line-height: 1.8;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.65);
+      z-index: 999;
+      padding: 20px;
+      overflow-y: auto;
+    }
+    .modal.active { display: flex; align-items: flex-start; justify-content: center; }
+    .modal-content {
+      background: #fff;
+      max-width: 820px;
+      width: 100%;
+      border-radius: 14px;
+      padding: 32px;
+      margin: 30px auto;
+      position: relative;
+      border-top: 5px solid var(--accent-gold);
+    }
+    .close-modal {
+      position: absolute;
+      inset-inline-end: 18px;
+      top: 16px;
+      background: #F3EFE6;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .modal-content h2 {
+      font-family: 'Amiri', serif;
+      font-size: 28px;
+      color: var(--primary-deep);
+      margin: 10px 0 12px;
+    }
+    .modal-body {
+      font-size: 16px;
+      line-height: 2.1;
+      color: #2B2B2B;
+      white-space: pre-line;
+    }
+
+    footer {
+      background: var(--primary-deep);
+      color: #D2CBB8;
+      text-align: center;
+      padding: 34px 20px;
+      margin-top: 64px;
+      font-size: 14px;
+    }
+    footer strong { color: #FAF8F3; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand">
+        <div class="brand-mark">ر</div>
+        <div class="brand-text">
+          <h1 id="brandTitle">خانقاہ رائے پور</h1>
+          <span>KHANQAH RAIPUR ARCHIVE</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#daily" id="navDaily">آج کا پیغام</a>
+        <a href="#biographies" id="navBio">تراجم و سوانح</a>
+        <a href="#research" id="navRes">تحقیقی مجلہ</a>
+        <a href="#chains" id="navChain">اسانید و شجرے</a>
+        <a href="#gallery" id="navGal">دستاویزات و کارڈز</a>
+        <div class="lang-switcher">
+          <button class="lang-btn active" onclick="setLang('ur')">اردو</button>
+          <button class="lang-btn" onclick="setLang('ar')">العربية</button>
+          <button class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-badge" id="heroBadge">ڈیجیٹل تحقیقی دائرۃ المعارف • پہلا شمارہ</div>
+      <h2 id="heroTitle">خانقاہ رائے پور کی تاریخ، مستند تراجم اور سلاسلِ اسناد</h2>
+      <p id="heroDesc">حضرت مولانا شاہ عبد القادر رائے پوری، حضرت شاہ عبد الجلیل رائے پوری، اکابر کی ملاقاتوں اور تاریخی دستاویزات کی تحقیق کا جامع مرکز۔</p>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="تلاش کریں: شیخ، تحقیق، سند یا تاریخی واقعہ..." />
+        <button id="searchBtn" onclick="renderAll()">تلاش</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="daily">
+    <div class="daily-quote">
+      <span id="dailyLabel">آج کا انتخاب • مستند قول</span>
+      <blockquote id="dailyQuote">«بزرگوں کے آثار کی حفاظت نقل میں تحقیق اور اصلی مصادر سے اسانید کی توثیق ہی سے ممکن ہے۔»</blockquote>
+      <p id="dailySource" style="color:#D2CBB8; font-size:14px;">— منہجِ تحقیق و توثیق، خانقاہ رائے پور آرکائیو</p>
+    </div>
+  </section>
+
+  <section id="biographies">
+    <div class="section-header">
+      <h3 id="secBioTitle">تراجم و سوانح</h3>
+      <p id="secBioDesc">اکابرِ رائے پور، ان کے اساتذہ اور تلامذہ کے مستند حالات</p>
+    </div>
+    <div class="grid" id="biographiesGrid"></div>
+  </section>
+
+  <section id="research">
+    <div class="section-header">
+      <h3 id="secResTitle">تحقیقی مقالات و مجلہ</h3>
+      <p id="secResDesc">مفصل اور مدون تحقیقی مضامین</p>
+    </div>
+    <div class="grid" id="researchGrid"></div>
+  </section>
+
+  <section id="chains">
+    <div class="section-header">
+      <h3 id="secChainTitle">اسانید و شجرے</h3>
+      <p id="secChainDesc">کتبِ ستہ اور اکابرِ رائے پور کے سلاسلِ حدیث</p>
+    </div>
+    <div class="grid" id="chainsGrid"></div>
+  </section>
+
+  <section id="gallery">
+    <div class="section-header">
+      <h3 id="secGalTitle">کارڈز اور تاریخی دستاویزات</h3>
+      <p id="secGalDesc">روزانہ کے تحقیقی کارڈز اور تصویری ذخیرہ</p>
+    </div>
+    <div class="grid" id="galleryGrid"></div>
+  </section>
+
+  <div class="modal" id="articleModal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">×</button>
+      <span class="card-tag" id="modalTag"></span>
+      <h2 id="modalTitle"></h2>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong id="footerBrand">خانقاہ رائے پور (Khanqah Raipur)</strong></p>
+    <p id="footerNote" style="margin-top:6px; font-size:12px;">© 2026 جملہ حقوقِ تحقیق محفوظ ہیں</p>
+  </footer>
+
+  <script>
+    const uiText = {
+      ur: {
+        dir: "rtl",
+        pageTitle: "خانقاہ رائے پور | تحقیقی مجلہ، تراجم اور اسانید",
+        brandTitle: "خانقاہ رائے پور",
+        navDaily: "آج کا پیغام", navBio: "تراجم و سوانح", navRes: "تحقیقی مجلہ", navChain: "اسانید و شجرے", navGal: "دستاویزات و کارڈز",
+        heroBadge: "ڈیجیٹل تحقیقی دائرۃ المعارف • پہلا شمارہ",
+        heroTitle: "خانقاہ رائے پور کی تاریخ، مستند تراجم اور سلاسلِ اسناد",
+        heroDesc: "حضرت مولانا شاہ عبد القادر رائے پوری، حضرت شاہ عبد الجلیل رائے پوری، اکابر کی ملاقاتوں اور تاریخی دستاویزات کی تحقیق کا جامع مرکز۔",
+        searchPlaceholder: "تلاش کریں: شیخ، تحقیق، سند یا تاریخی واقعہ...",
+        searchBtn: "تلاش",
+        dailyLabel: "آج کا انتخاب • مستند قول",
+        dailyQuote: "«بزرگوں کے آثار کی حفاظت نقل میں تحقیق اور اصلی مصادر سے اسانید کی توثیق ہی سے ممکن ہے۔»",
+        dailySource: "— منہجِ تحقیق و توثیق، خانقاہ رائے پور آرکائیو",
+        secBioTitle: "تراجم و سوانح", secBioDesc: "اکابرِ رائے پور، ان کے اساتذہ اور تلامذہ کے مستند حالات",
+        secResTitle: "تحقیقی مقالات و مجلہ", secResDesc: "مفصل اور مدون تحقیقی مضامین",
+        secChainTitle: "اسانید و شجرے", secChainDesc: "کتبِ ستہ اور اکابرِ رائے پور کے سلاسلِ حدیث",
+        secGalTitle: "کارڈز اور تاریخی دستاویزات", secGalDesc: "روزانہ کے تحقیقی کارڈز اور تصویری ذخیرہ",
+        readBtn: "مضمون پڑھیں ←",
+        updated: "تحدیث",
+        footerBrand: "خانقاہ رائے پور (Khanqah Raipur)",
+        footerNote: "© 2026 جملہ حقوقِ تحقیق محفوظ ہیں"
+      },
+      ar: {
+        dir: "rtl",
+        pageTitle: "خانقاه رايبور | موسوعة ومجلة الأبحاث والتراجم والأسانيد",
+        brandTitle: "خانقاه رايبور",
+        navDaily: "إضاءة اليوم", navBio: "التراجم", navRes: "مجلد الأبحاث", navChain: "الأسانيد والمشجرات", navGal: "الوثائق والبطاقات",
+        heroBadge: "الموسوعة البحثية الرقمية • الإصدار الأول",
+        heroTitle: "تراث خانقاه رايبور، التراجم الموثقة، وسلاسل الإسناد",
+        heroDesc: "منصة علمية مفتوحة لتوثيق سيرة الشيخ عبد القادر الرايبوري، والشيخ عبد الجليل الرايبوري، ولقاءات العلماء، والأسانيد والوثائق التاريخية.",
+        searchPlaceholder: "ابحث عن شيخ، بحث، سند، أو موقف تاريخي...",
+        searchBtn: "بحث",
+        dailyLabel: "إضاءة اليوم • بطاقة موثقة",
+        dailyQuote: "«إنما تُحفظ آثار العلماء بالتحقيق والتثبت في النقل، وتوثيق الأسانيد واللقاءات من مصادرها الأصلية المعتمدة.»",
+        dailySource: "— من منهج التحرير والتوثيق في أرشيف خانقاه رايبور",
+        secBioTitle: "قسم التراجم والسير", secBioDesc: "ملفات موسوعية عن أعلام رايبور ومشايخهم وتلامذتهم",
+        secResTitle: "مجلد الأبحاث والدراسات", secResDesc: "أبحاث مطولة ومحررة قابلة للقراءة",
+        secChainTitle: "الأسانيد والمشجرات الحديثية", secChainDesc: "سلاسل الإسناد للكتب التسعة وتفرعات الرواية عن مشايخ رايبور",
+        secGalTitle: "معرض البطاقات والوثائق", secGalDesc: "الإصدارات البصرية والبطاقات اليومية الموثقة",
+        readBtn: "اقرأ المقال ←",
+        updated: "تحديث",
+        footerBrand: "خانقاه رايبور (Khanqah Raipur)",
+        footerNote: "© 2026 جميع الحقوق البحثية محفوظة"
+      },
+      en: {
+        dir: "ltr",
+        pageTitle: "Khanqah Raipur | Research Archive, Biographies & Hadith Chains",
+        brandTitle: "Khanqah Raipur",
+        navDaily: "Daily Quote", navBio: "Biographies", navRes: "Research", navChain: "Isnad Chains", navGal: "Documents",
+        heroBadge: "Digital Research Encyclopedia • Edition I",
+        heroTitle: "Heritage of Khanqah Raipur, Verified Biographies & Isnad Chains",
+        heroDesc: "A scholarly archive documenting the lives of Shah Abdul Qadir Raipuri, Shah Abdul Jalil Raipuri, historical gatherings, and authentic manuscripts.",
+        searchPlaceholder: "Search scholars, papers, chains, or events...",
+        searchBtn: "Search",
+        dailyLabel: "Daily Highlight • Verified Note",
+        dailyQuote: "“The legacy of scholars is preserved through rigorous verification and documenting transmission chains from primary sources.”",
+        dailySource: "— Editorial Methodology, Khanqah Raipur Archive",
+        secBioTitle: "Biographies", secBioDesc: "Verified profiles of the scholars of Raipur and their teachers",
+        secResTitle: "Research Journal", secResDesc: "In-depth historical studies and edited papers",
+        secChainTitle: "Hadith Chains (Isnad)", secChainDesc: "Transmission trees connected to the Six Books and major teachers",
+        secGalTitle: "Cards & Historical Documents", secGalDesc: "Daily visual cards and archival documents",
+        readBtn: "Read More →",
+        updated: "Updated",
+        footerBrand: "Khanqah Raipur Research Archive",
+        footerNote: "© 2026 All research rights reserved"
+      }
+    };
+
+    const articlesData = [
+      {
+        category: "biographies",
+        date: "2026",
+        ur: {
+          tag: "سوانح عمری",
+          title: "حضرت مولانا شاہ عبد القادر رائے پوری: حیات و تربیتی منہج",
+          excerpt: "حضرت شاہ عبد القادر رائے پوری کی علمی نشوونما، خانقاہ رائے پور کی خدمات اور اکابر علماء کے ساتھ آپ کے واقعات کا مستند مطالعہ۔",
+          content: "حضرت مولانا شاہ عبد القادر رائے پوری برصغیر کی علمی و روحانی تاریخ کی نمایاں شخصیت ہیں۔\n\n• تعلیم و اساتذہ: آپ نے حضرت مولانا عبد العلی میرٹھی اور دیگر اکابر سے استفادہ کیا۔\n• علمی و تربیتی اثر: آپ کے دور میں خانقاہ رائے پور اہلِ علم و تحقیق کا مرجع رہی۔"
+        },
+        ar: {
+          tag: "ترجمة علمية",
+          title: "الشيخ عبد القادر الرايبوري: سيرته ومنهجه التربوي",
+          excerpt: "قراءة موثقة في نشأة الشيخ عبد القادر الرايبوري وتكوينه العلمي ودوره في إحياء خانقاه رايبور.",
+          content: "تُعد سيرة الشيخ عبد القادر الرايبوري من أبرز المحطات في تاريخ المدرسة العلمية والتربوية في شبه القارة الهندية.\n\n• النشأة والتكوين: تلقى علومه على يد كبار المشايخ وفي مقدمتهم الشيخ عبد العلي الميرتي."
+        },
+        en: {
+          tag: "Biography",
+          title: "Shah Abdul Qadir Raipuri: Life & Educational Legacy",
+          excerpt: "A documented study of the upbringing, teachers, and scholarly influence of Shah Abdul Qadir Raipuri.",
+          content: "Shah Abdul Qadir Raipuri stands as a central figure in the scholarly and spiritual heritage of the Indian subcontinent.\n\n• Formation: He studied under prominent scholars including Abdul Ali al-Mirathi."
+        }
+      },
+      {
+        category: "biographies",
+        date: "2026",
+        ur: {
+          tag: "تحقیقی ترجمہ",
+          title: "حضرت شاہ عبد الجلیل رائے پوری: علمی زندگی اور ورثہ",
+          excerpt: "حضرت شاہ عبد الجلیل رائے پوری (برادرزادہ حضرت شاہ عبد القادر) کے اساتذہ، اسانید اور خانقاہ کی خدمات پر جامع تحقیق۔",
+          content: "حضرت شاہ عبد الجلیل رائے پوری اپنے چچا حضرت شاہ عبد القادر رائے پوری کے علمی و روحانی ورثہ کے امین تھے۔\n\n• مشہور اساتذہ حدیث: شیخ الحدیث مولانا محمد زکریا کاندھلوی، مولانا عبد الرحمن کامل پوری، اور مولانا عبد اللطیف پورقاضوی۔"
+        },
+        ar: {
+          tag: "ترجمة محققة",
+          title: "الشيخ عبد الجليل الرايبوري: حياته العلمية وإرثه",
+          excerpt: "بحث شامل عن نسب الشيخ عبد الجليل الرايبوري وشيوخه في الحديث وتوليه شؤون خانقاه رايبور.",
+          content: "يمثل الشيخ عبد الجليل الرايبوري امتداداً أصيلاً لمدرسة عمه الشيخ عبد القادر الرايبوري.\n\n• أبرز شيوخه في الإسناد: الشيخ محمد زكريا الكاندهلوي، الشيخ عبد الرحمن الكاملپوري، الشيخ عبد اللطيف البورقاضوي."
+        },
+        en: {
+          tag: "Verified Bio",
+          title: "Shah Abdul Jalil Raipuri: Scholarly Life & Heritage",
+          excerpt: "Comprehensive research covering the lineage, hadith teachers, and leadership of Shah Abdul Jalil Raipuri.",
+          content: "Shah Abdul Jalil Raipuri carried forward the scholarly legacy of his uncle Shah Abdul Qadir Raipuri.\n\n• Notable Hadith Teachers: Zakariyya Kandhlawi, Abd al-Rahman Kanpuri, and Abd al-Latif Pur Qadawi."
+        }
+      },
+      {
+        category: "research",
+        date: "2026",
+        ur: {
+          tag: "تحقیقی مجلہ",
+          title: "خانقاہ رائے پور میں اکابر علماء کی تاریخی ملاقاتیں",
+          excerpt: "مولانا ابو الحسن علی ندوی اور شیخ محمد زکریا کاندھلوی کی خانقاہ میں حاضری اور علمی مجالس کا تاریخی جائزہ۔",
+          content: "خانقاہ رائے پور میں متعدد تاریخی علمی اجتماعات منعقد ہوئے جن کا ذکر مولانا ابو الحسن علی ندوی کی تحریروں میں محفوظ ہے۔"
+        },
+        ar: {
+          tag: "مجلد الأبحاث",
+          title: "لقاءات كبار المشايخ في خانقاه رايبور",
+          excerpt: "رصد تاريخي للاجتماعات العلمية والمواقف المروية عن أبي الحسن الندوي والشيخ محمد زكريا في رحاب الخانقاه.",
+          content: "شهدت خانقاه رايبور لقاءات علمية تاريخية جمعت أعلام الحديث والتربية والتاريخ الإسلامي."
+        },
+        en: {
+          tag: "Research Paper",
+          title: "Historic Gatherings of Scholars at Khanqah Raipur",
+          excerpt: "Historical documentation of meetings involving Abul Hasan Ali Nadwi and Zakariyya Kandhlawi.",
+          content: "Khanqah Raipur hosted significant scholarly gatherings documented in primary biographical works."
+        }
+      },
+      {
+        category: "chains",
+        date: "2026",
+        ur: {
+          tag: "اسناد و شجرہ",
+          title: "صحیح بخاری میں حضرت عبد الجلیل رائے پوری کی اسانید",
+          excerpt: "شاہ ولی اللہ دہلوی اور حسن عجیمی تک متصل ہونے والے سلاسلِ حدیث کا تحقیقی خاکہ۔",
+          content: "حضرت شاہ عبد الجلیل رائے پوری مندرجہ ذیل اکابر سے صحیح بخاری کی روایت کرتے ہیں:\n1. مولانا محمد زکریا کاندھلوی\n2. مولانا عبد الرحمن کامل پوری\n3. مولانا عبد اللطیف پورقاضوی"
+        },
+        ar: {
+          tag: "إسناد ومشجرة",
+          title: "أسانيد الشيخ عبد الجليل الرايبوري في صحيح البخاري",
+          excerpt: "سلسلة إسناد موثقة تتصل إلى الإمام البخاري وصولاً إلى الشاه ولي الله الدهلوي وحسن العجيمي.",
+          content: "يروي الشيخ عبد الجليل الرايبوري صحيح الإمام البخاري عن:\n1. الشيخ محمد زكريا الكاندهلوي\n2. الشيخ عبد الرحمن الكاملپوري\n3. الشيخ عبد اللطيف البورقاضوي"
+        },
+        en: {
+          tag: "Isnad Tree",
+          title: "Chains of Sahih al-Bukhari via Shah Abdul Jalil Raipuri",
+          excerpt: "Verified transmission lines reaching Shah Waliullah Dehlawi and Hasan al-Ujaymi.",
+          content: "Major transmission branches include:\n1. Zakariyya Kandhlawi\n2. Abd al-Rahman Kanpuri\n3. Abd al-Latif Pur Qadawi"
+        }
+      },
+      {
+        category: "gallery",
+        date: "2026",
+        ur: {
+          tag: "روزانہ کارڈ",
+          title: "دستاویزی کارڈ: تحقیق اور تثبت کا اصول",
+          excerpt: "اسانید اور تاریخی واقعات کی تصدیق کے لیے تیار کردہ تحقیقی کارڈ۔",
+          content: "یہ حصہ ان کارڈز کے لیے ہے جو آپ اپنے ذاتی admin.html سے تیار کر کے یہاں شامل کریں گے۔"
+        },
+        ar: {
+          tag: "بطاقة يومية",
+          title: "بطاقة توثيق: أثر التثبت في الأسانيد",
+          excerpt: "تصميم بصري جاهز للنشر والمشاركة يبرز قاعدة التثبت في الرواية.",
+          content: "هذا القسم مخصص لعرض البطاقات التي تصممها من لوحة التحكم الخاصة بك (admin.html)."
+        },
+        en: {
+          tag: "Daily Card",
+          title: "Archival Card: Principles of Verification",
+          excerpt: "A ready-to-share visual card highlighting verification in historical transmission.",
+          content: "This section showcases visual cards generated privately via your admin.html studio."
+        }
+      }
+    ];
+
+    let currentLang = 'ur';
+
+    function setLang(lang) {
+      currentLang = lang;
+      const t = uiText[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = t.dir;
+      document.title = t.pageTitle;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active',
+          (lang === 'ur' && btn.textContent === 'اردو') ||
+          (lang === 'ar' && btn.textContent === 'العربية') ||
+          (lang === 'en' && btn.textContent === 'English')
+        );
+      });
+
+      const ids = ['brandTitle','navDaily','navBio','navRes','navChain','navGal','heroBadge','heroTitle','heroDesc','searchBtn','dailyLabel','dailyQuote','dailySource','secBioTitle','secBioDesc','secResTitle','secResDesc','secChainTitle','secChainDesc','secGalTitle','secGalDesc','footerBrand','footerNote'];
+      ids.forEach(id => { document.getElementById(id).textContent = t[id]; });
+      document.getElementById('searchInput').placeholder = t.searchPlaceholder;
+      renderAll();
+    }
+
+    function renderAll() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const t = uiText[currentLang];
+      const containers = {
+        biographies: document.getElementById("biographiesGrid"),
+        research: document.getElementById("researchGrid"),
+        chains: document.getElementById("chainsGrid"),
+        gallery: document.getElementById("galleryGrid")
+      };
+      Object.values(containers).forEach(el => el.innerHTML = "");
+
+      articlesData.forEach((item, index) => {
+        const d = item[currentLang];
+        if (q && !(d.title.toLowerCase().includes(q) || d.excerpt.toLowerCase().includes(q) || d.content.toLowerCase().includes(q))) {
+          return;
+        }
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = `
+          <span class="card-tag">${d.tag}</span>
+          <h4>${d.title}</h4>
+          <p>${d.excerpt}</p>
+          <div class="card-meta">
+            <span>${t.updated}: ${item.date}</span>
+            <button class="btn-read" onclick="openArticle(${index})">${t.readBtn}</button>
+          </div>
+        `;
+        containers[item.category].appendChild(card);
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("input", renderAll);
+
+    function openArticle(index) {
+      const d = articlesData[index][currentLang];
+      document.getElementById("modalTag").textContent = d.tag;
+      document.getElementById("modalTitle").textContent = d.title;
+      document.getElementById("modalBody").textContent = d.content;
+      document.getElementById("articleModal").classList.add("active");
+    }
+
+    function closeModal() {
+      document.getElementById("articleModal").classList.remove("active");
+    }
+
+    window.addEventListener("click", (e) => {
+      if (e.target.id === "articleModal") closeModal();
+    });
+
+    setLang('ur');
+  </script>
+</body>
+</html>
